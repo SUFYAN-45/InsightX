@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (we will commit only small sample datasets)
+backend/data/raw/*
+backend/data/processed/*
+
+!backend/data/raw/.gitkeep
+!backend/data/processed/.gitkeep
+!backend/data/raw/sample_orders.csv

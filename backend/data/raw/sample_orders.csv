@@ -1,0 +1,11 @@
+order_id,customer_id,product,category,quantity,unit_price,status
+101,C01,Laptop,Electronics,1,55000,Delivered
+102,C02,Mouse,Accessories,2,500,Delivered
+103,C01,Keyboard,Accessories,1,1200,Delivered
+104,C03,Monitor,Electronics,2,12000,Cancelled
+105,C04,Mouse,Accessories,3,500,Delivered
+106,C02,Laptop,Electronics,1,55000,Delivered
+107,C05,Headphones,Electronics,2,2500,Returned
+108,C03,Keyboard,Accessories,2,1200,Delivered
+109,C06,Monitor,Electronics,1,12000,Delivered
+110,C04,Mouse,Accessories,1,500,Delivered
